@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cmd_1",
+    "name": "ping",
+    "description": "Responde con Pong! y la latencia del bot",
+    "response": "🏓 Pong! Latencia: {ping}ms",
+    "enabled": true,
+    "uses": 0,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "cmd_2",
+    "name": "info",
+    "description": "Muestra información del servidor",
+    "response": "📊 Servidor: **{serverName}** | Miembros: **{memberCount}** | Canales: **{channelCount}**",
+    "enabled": true,
+    "uses": 0,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "cmd_3",
+    "name": "ayuda",
+    "description": "Muestra todos los comandos disponibles",
+    "response": "📋 **Comandos disponibles:**\n{commandList}",
+    "enabled": true,
+    "uses": 0,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "cmd_4",
+    "name": "say",
+    "description": "El bot repite lo que escribes",
+    "response": "{args}",
+    "enabled": true,
+    "uses": 0,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  }
+]
